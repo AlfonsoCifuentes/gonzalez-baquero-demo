@@ -1,0 +1,374 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.py-large {
+    padding: 100px 0;
+}
+
+.bg-soft {
+    background-color: #f4f4f4;
+}
+
+.bg-teal {
+    background-color: #005f6b;
+}
+
+.text-white {
+    color: #fff;
+}
+
+/* Typography */
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #004a55;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #004a55;
+}
+
+p {
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.highlight {
+    color: #005f6b;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #004a55;
+    letter-spacing: -1px;
+}
+
+.logo .accent {
+    color: #005f6b;
+    font-weight: 400;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #005f6b;
+}
+
+.header-cta {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.phone {
+    text-decoration: none;
+    color: #005f6b;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #005f6b;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #004a55;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,95,107,0.3);
+}
+
+.btn-secondary {
+    background-color: #fff;
+    color: #005f6b;
+    border: 2px solid #005f6b;
+}
+
+.btn-secondary:hover {
+    background-color: #005f6b;
+    color: #fff;
+}
+
+.btn-large {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #005f6b;
+    border: 2px solid #005f6b;
+    margin-top: 1rem;
+}
+
+.btn-outline:hover {
+    background-color: #005f6b;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), 
+                url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=2000');
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0;
+    text-align: left;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    margin-bottom: 3rem;
+    color: #444;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 1.5rem;
+}
+
+/* Technology Grid */
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.tech-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.tech-card:hover {
+    transform: translateY(-10px);
+}
+
+.tech-card .icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Team Section */
+.team-flex {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.team-image {
+    flex: 1;
+}
+
+.team-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 20px 20px 0 #005f6b;
+}
+
+.team-content {
+    flex: 1.2;
+}
+
+.subtitle {
+    display: block;
+    color: #005f6b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+/* Treatments Grid */
+.treatments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.treatment-item {
+    padding: 30px;
+    border-left: 4px solid #005f6b;
+    background: #fff;
+}
+
+.t-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Reviews */
+.reviews-section .section-header {
+    margin-bottom: 40px;
+}
+
+.rating {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.review-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+cite {
+    font-style: normal;
+    font-weight: 700;
+    opacity: 0.8;
+}
+
+/* Footer */
+footer {
+    background-color: #f9f9f9;
+    color: #333;
+    border-top: 1px solid #eee;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.footer-info .logo {
+    margin-bottom: 1.5rem;
+}
+
+.footer-grid h3 {
+    margin-bottom: 1.5rem;
+}
+
+.footer-bottom {
+    padding-top: 40px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .team-flex {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .team-image img {
+        box-shadow: 10px 10px 0 #005f6b;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links, .header-cta .phone {
+        display: none;
+    }
+    
+    .hero {
+        padding: 100px 0;
+        text-align: center;
+    }
+    
+    .hero-btns {
+        justify-content: center;
+        flex-direction: column;
+    }
+}
